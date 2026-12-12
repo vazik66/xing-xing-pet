@@ -1,0 +1,18 @@
+[Desktop Entry]
+Type=Application
+Name=Xing Xing
+Name[ru]=Син Син
+Comment=Animated desktop companion for Wayland
+Comment[ru]=Голосовой помощник на рабочем столе Wayland
+Exec=xing-xing
+Icon=xing-xing
+Terminal=false
+StartupNotify=false
+StartupWMClass=xing-xing
+Categories=Utility;
+Actions=Chat;
+
+[Desktop Action Chat]
+Name=Chat
+Name[ru]=Открыть чат
+Exec=xing-xing --chat

@@ -1,0 +1,13 @@
+Build/
+.DS_Store
+.venv/
+__pycache__/
+.ruff_cache/
+.pytest_cache/
+*.py[cod]
+.env
+.env.*
+!.env.example
+*.local
+*.key
+*.pem
